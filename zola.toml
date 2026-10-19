@@ -1,0 +1,52 @@
+base_url = "https://about.bofe.app"
+
+build_search_index = false
+compile_sass = false
+default_language = "en"
+minify_html = true
+
+[markdown.highlighting]
+theme = "catppuccin-mocha"
+
+[translations]
+lang-name = "English"
+
+client-repository = "Client repository"
+description = "With Bofe you can upload and manage your files"
+download = "Download"
+get-it-on-google-play = "Get it on Google Play"
+go-to-source-code = "Go to source code"
+go-to-web-app = "Go to web app"
+home = "Home"
+open-source = "Open Source"
+open-source-description = "Bofe is completely open source and available under the AGPL v3 license."
+or = "or"
+privacy-policy = "Privacy Policy"
+server-repository = "Server repository"
+service-status = "Service Status"
+tagline = "Cloud storage platform"
+terms-of-service = "Terms of Service"
+version = "Version"
+
+[languages.es.translations]
+lang-name = "Español"
+
+client-repository = "Repositorio del cliente"
+description = "Con Bofe puedes subir y manejar tus archivos"
+download = "Descargar"
+get-it-on-google-play = "Obtenla en Google Play"
+go-to-source-code = "Ir al código fuente"
+go-to-web-app = "Ir a la web app"
+home = "Inicio"
+open-source = "Código Abierto"
+open-source-description = "Bofe es completamente código abierto y está disponible bajo la licencia AGPL v3."
+or = "o"
+privacy-policy = "Política de Privacidad"
+server-repository = "Repositorio del servidor"
+service-status = "Estado del Servicio"
+tagline = "Plataforma de almacenamiento en la nube"
+terms-of-service = "Términos de Servicio"
+version = "Versión"
+
+[extra]
+version = "0.0.0-alpha.10"
