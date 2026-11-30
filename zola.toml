@@ -66,3 +66,6 @@ version = "Versión"
 
 [extra]
 version = "0.0.0-alpha.10"
+
+[link_checker]
+skip_prefixes = ["https://bofe.app"]
