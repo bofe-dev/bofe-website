@@ -25,13 +25,13 @@
     </div>
 </section>
 
-<section id="software" class="mt-8">
+<section id="features" class="mt-8" aria-labelledby="features-title">
     <div class="hero bg-base-200 p-4 rounded-2xl">
         <div class="hero-content w-full">
             <div class="w-full">
-                <h2 class="h2 text-center">{{ trans(key="product-overview", lang=lang) }}</h2>
+                <h2 id="features-title" class="h2 text-center">{{ trans(key="features", lang=lang) }}</h2>
 
-                <p class="mt-4 text-lg">{{ trans(key="product-overview-description", lang=lang) }}</p>
+                <p class="mt-4 text-lg">{{ trans(key="features-description", lang=lang) }}</p>
 
                 <div class="grid gap-4 mt-6 sm:grid-cols-3">
                     <article class="card bg-base-100">
@@ -55,6 +55,46 @@
                         </div>
                     </article>
                 </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="pricing" class="mt-8">
+    <div class="hero bg-base-200 p-4 rounded-2xl">
+        <div class="hero-content w-full">
+            <div class="w-full">
+                <h2 class="h2 text-center">{{ trans(key="pricing", lang=lang) }}</h2>
+
+                <p class="mt-4 text-lg">{{ trans(key="pricing-description", lang=lang) }}</p>
+
+                <div class="grid gap-4 mt-6 sm:grid-cols-3">
+                    <article class="card bg-base-100">
+                        <div class="card-body">
+                            <h3 class="card-title">{{ trans(key="pricing-free-title", lang=lang) }}</h3>
+                            <p>{{ trans(key="pricing-free-description", lang=lang) | replace(from="{free_quota}", to=config.extra.free_quota) }}</p>
+                        </div>
+                    </article>
+
+                    <article class="card bg-base-100">
+                        <div class="card-body">
+                            <h3 class="card-title">{{ trans(key="pricing-paid-title", lang=lang) }}</h3>
+                            <p>{{ trans(key="pricing-paid-description", lang=lang) | replace(from="{max_quota}", to=config.extra.max_quota) | replace(from="{price_gib_month}", to=config.extra.price_gib_month) }}</p>
+                        </div>
+                    </article>
+
+                    <article class="card bg-base-100">
+                        <div class="card-body">
+                            <h3 class="card-title">{{ trans(key="pricing-payment-title", lang=lang) }}</h3>
+                            <p>{{ trans(key="pricing-payment-description", lang=lang) }}</p>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="mt-4 text-sm opacity-75">
+                    {{ trans(key="pricing-note", lang=lang) }}
+                    <a class="link" href="/terms#12-subscriptions-and-storage-billing">{{ trans(key="terms-of-service", lang=lang) }}</a>.
+                </p>
             </div>
         </div>
     </div>
