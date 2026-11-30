@@ -1,7 +1,4 @@
-{% extends "base.html" %}
-
-{% block title %} {{ super() }} - {{ trans(key="tagline", lang=lang) }} {% endblock title %}
-
+{% extends "base.html" %} {% block title %} {{ super() }} - {{ trans(key="tagline", lang=lang) }} {% endblock title %}
 {% block content %}
 <section>
     <div class="hero bg-base-200 p-4 rounded-2xl">
@@ -15,13 +12,48 @@
                     <a class="btn btn-outline btn-primary btn-lg" href="https://bofe.app" target="_blank">
                         {{ trans(key="go-to-web-app", lang=lang) }}
                     </a>
-                    <a href="https://play.google.com/store/apps/details?id=app.bofe" target="_blank">
+                    <!-- <a href="https://play.google.com/store/apps/details?id=app.bofe" target="_blank">
                         <img
                             class="h-12"
                             alt="{{trans(key="get-it-on-google-play", lang=lang) }}"
                             src="{{ get_url(path='google-play.svg') }}"
                         />
-                    </a>
+                        </a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="software" class="mt-8">
+    <div class="hero bg-base-200 p-4 rounded-2xl">
+        <div class="hero-content w-full">
+            <div class="w-full">
+                <h2 class="h2 text-center">{{ trans(key="product-overview", lang=lang) }}</h2>
+
+                <p class="mt-4 text-lg">{{ trans(key="product-overview-description", lang=lang) }}</p>
+
+                <div class="grid gap-4 mt-6 sm:grid-cols-3">
+                    <article class="card bg-base-100">
+                        <div class="card-body">
+                            <h3 class="card-title">{{ trans(key="files-title", lang=lang) }}</h3>
+                            <p>{{ trans(key="files-description", lang=lang) }}</p>
+                        </div>
+                    </article>
+
+                    <article class="card bg-base-100">
+                        <div class="card-body">
+                            <h3 class="card-title">{{ trans(key="preview-title", lang=lang) }}</h3>
+                            <p>{{ trans(key="preview-description", lang=lang) }}</p>
+                        </div>
+                    </article>
+
+                    <article class="card bg-base-100">
+                        <div class="card-body">
+                            <h3 class="card-title">{{ trans(key="security-title", lang=lang) }}</h3>
+                            <p>{{ trans(key="security-description", lang=lang) }}</p>
+                        </div>
+                    </article>
                 </div>
             </div>
         </div>
