@@ -86,7 +86,7 @@ version = "Versión"
 free_quota = "1 GiB"
 max_quota = "100 GiB"
 price_gib_month = "$ 0.01 USD"
-version = "0.0.0-alpha.10"
+version = "0.0.0-alpha.11"
 
 [link_checker]
 skip_prefixes = ["https://bofe.app"]
