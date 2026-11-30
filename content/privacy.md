@@ -1,8 +1,8 @@
 +++
 title = "Privacy Policy"
 slug = "privacy"
-date = "2026-10-19"
-updated = "2026-10-19"
+date = "2026-11-29"
+updated = "2026-11-29"
 +++
 
 Bofe Group ("**we**," "**us**," or "**our**"), is a non-profit organization consisting of a small group of people located in Buenos Aires, Argentina.
@@ -25,7 +25,7 @@ This Privacy Notice is governed by and defined following the laws of Argentina. 
 
 **Do we process any sensitive personal information?** Some of the information may be considered "special" or "sensitive" in certain jurisdictions, for example your racial or ethnic origins, sexual orientation, and religious beliefs. We do not process sensitive personal information.
 
-**Do we collect any information from third parties?** We do not collect any information from third parties.
+**Do we collect any information from third parties?** We receive subscription and billing status information from our payment provider, Polar, such as subscription identifiers, status, and billing dates. We do not buy personal information from data brokers or advertising networks.
 
 **How do we process your information?** We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We process your information only when we have a valid legal reason to do so. Learn more about [how we process your information](#2-how-do-we-process-your-information).
 
@@ -33,7 +33,7 @@ This Privacy Notice is governed by and defined following the laws of Argentina. 
 
 **What are your rights?** Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about [your privacy rights](#7-what-are-your-privacy-rights).
 
-**How do you exercise your rights?** The easiest way to exercise your rights is by submitting by contacting us at [contact@bofe.app](mailto:contact@bofe.app). We will consider and act upon any request in accordance with applicable data protection laws.
+**How do you exercise your rights?** The easiest way to exercise your rights is by contacting us at [contact@bofe.app](mailto:contact@bofe.app). We will consider and act upon any request in accordance with applicable data protection laws.
 
 Want to learn more about what we do with any information we collect? [Review the Privacy Notice in full](#table-of-contents).
 
@@ -72,11 +72,15 @@ We collect personal information that you voluntarily provide to us when you regi
 **Personal Information Provided by You.** The personal information that we collect depends on the context of your interactions with us and the Services, the choices you make, and the products and features you use. The personal information we collect may include the following:
 
 - names
+- dates of birth
+- country of residence
 - email addresses
 - usernames
-- passwords
+- account credentials
 
 **Sensitive Information.** We do not process sensitive information.
+
+We do not receive or store full payment card details. Payment card information is handled by Polar when you complete checkout.
 
 All personal information that you provide to us must be true, complete, and accurate, and you must notify us of any changes to such personal information.
 
@@ -88,6 +92,7 @@ All personal information that you provide to us must be true, complete, and accu
 
 - **To facilitate account creation and authentication and otherwise manage user accounts.** We may process your information so you can create and log in to your account, as well as keep your account in working order.
 - **To deliver and facilitate delivery of services to the user.** We may process your information to provide you with the requested service.
+- **To manage subscriptions and usage-based billing.** We use your account, billing, and usage information to activate paid storage, measure storage above the free quota, calculate charges, and keep billing records. This processing is necessary to perform our contract with you, to comply with tax and accounting obligations, and to prevent fraud.
 - **To respond to user inquiries/offer support to users.** We may process your information to respond to your inquiries and solve any potential issues you might have with the requested service.
 - **To send administrative information to you.** We may process your information to send you details about our products and services, changes to our terms and policies, and other similar information.
 - **To request feedback.** We may process your information when necessary to request feedback and to contact you about your use of our Services.
@@ -101,26 +106,27 @@ All personal information that you provide to us must be true, complete, and accu
 We may need to share your personal information in the following situations:
 
 - **Business Transfers.** We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
+- **Payment and subscription processing.** We share your name, email address, IP address, billing name and country, and usage information with Polar so it can process payments and manage your subscription. Polar processes this information under its own [privacy policy](https://polar.sh/legal/privacy-policy) as well as our instructions. We do not receive or store full payment card details.
 
 ## 4. WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?
 
 **_In Short:_** _We are not responsible for the safety of any information that you share with third parties that we may link to or who advertise on our Services, but are not affiliated with, our Services._
 
-The Services may link to third-party websites, online services, or mobile applications and/or contain advertisements from third parties that are not affiliated with us and which may link to other websites, services, or applications. Accordingly, we do not make any guarantee regarding any such third parties, and we will not be liable for any loss or damage caused by the use of such third-party websites, services, or applications. The inclusion of a link towards a third-party website, service, or application does not imply an endorsement by us. We cannot guarantee the safety and privacy of data you provide to any third-party websites. Any data collected by third parties is not covered by this Privacy Notice. We are not responsible for the content or privacy and security practices and policies of any third parties, including other websites, services, or applications that may be linked to or from the Services. You should review the policies of such third parties and contact them directly to respond to your questions.
+The Services may link to third-party websites, online services, or mobile applications and/or contain advertisements from third parties that are not affiliated with us and which may link to other websites, services, or applications. Accordingly, we do not make any guarantee regarding any such third parties, and we will not be liable for any loss or damage caused by the use of such third-party websites, services, or applications. The inclusion of a link towards a third-party website, service, or application does not imply an endorsement by us. We cannot guarantee the safety and privacy of data you provide to any third-party websites. Any data collected by third parties is not covered by this Privacy Notice. We are not responsible for the content or privacy and security practices and policies of any third parties, including other websites, services, or applications that may be linked to or from the Services. You should review the policies of such third parties and contact them directly to respond to your questions. When you use the Polar checkout, information you provide directly to Polar is governed by Polar's [privacy policy](https://polar.sh/legal/privacy-policy), while information we send to Polar is covered by this Privacy Notice and by Polar's privacy policy.
 
 ## 5. HOW LONG DO WE KEEP YOUR INFORMATION?
 
 **_In Short:_** _We keep your information for as long as necessary to fulfill the purposes outlined in this Privacy Notice unless otherwise required by law._
 
-We will only keep your personal information for as long as it is necessary for the purposes set out in this Privacy Notice, unless a longer retention period is required or permitted by law (such as tax, accounting, or other legal requirements). No purpose in this notice will require us keeping your personal information for longer than three (3) months past the termination of the user's account.
+We will only keep your personal information for as long as necessary for the purposes set out in this Privacy Notice, unless a longer retention period is required or permitted by law. We generally do not intend to retain personal information for more than three (3) months after an account is terminated. We may retain specific information for longer where needed to prevent fraud, troubleshoot problems, assist with investigations, enforce our legal terms, or comply with legal requirements. We retain billing, transaction, and usage records for longer where required by applicable law or needed to resolve payment disputes.
 
-When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize such information, or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible.
+When we have no ongoing legitimate business need or legal requirement to process your personal information, we will delete or anonymize it. Information in backup archives may persist until it is removed through the normal backup lifecycle and will not be used for other purposes in the meantime.
 
 ## 6. DO WE COLLECT INFORMATION FROM MINORS?
 
-**_In Short:_** _We do not knowingly collect data from or market to children under 18 years of age._
+**_In Short:_** _The Services are intended for people aged 13 or older. Minors must have parental or guardian permission and supervision._
 
-We do not knowingly collect, solicit data from, or market to children under 18 years of age, nor do we knowingly sell such personal information. By using the Services, you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Services. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at [contact@bofe.app](mailto:contact@bofe.app).
+The Services are not intended for children under 13, and we do not knowingly collect their personal information. Users who are at least 13 but are minors in their jurisdiction must have permission from, and be directly supervised by, a parent or guardian. Users aged 13 to 17 may purchase a subscription only with the permission and supervision of a parent or guardian. If we learn that a child under 13 has provided personal information, we will take reasonable measures to deactivate the account and delete that information. If you believe a child under 13 has provided us with personal information, please contact us at [contact@bofe.app](mailto:contact@bofe.app).
 
 ## 7. WHAT ARE YOUR PRIVACY RIGHTS?
 
@@ -128,7 +134,7 @@ We do not knowingly collect, solicit data from, or market to children under 18 y
 
 **Withdrawing your consent:** If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us by using the contact details provided in the section "[HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](#10-how-can-you-contact-us-about-this-notice)" below.
 
-However, please note that this will not affect the lawfulness of the processing before its withdrawal nor, when applicable law allows, will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent.**
+However, please note that this will not affect the lawfulness of the processing before its withdrawal nor, when applicable law allows, will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent. Withdrawing consent or terminating your account does not delete billing, transaction, or usage records that we must retain by law or to resolve payment disputes.
 
 ### Account Information
 
@@ -149,7 +155,7 @@ Most web browsers and some mobile operating systems and mobile applications incl
 
 **_In Short:_** _Yes, we will update this notice as necessary to stay compliant with relevant laws._
 
-We may update this Privacy Notice from time to time. The updated version will be indicated by an updated "Revised" date at the top of this Privacy Notice. If we make material changes to this Privacy Notice, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this Privacy Notice frequently to be informed of how we are protecting your information.
+We may update this Privacy Notice from time to time. The updated version will be indicated by an updated date at the top of this Privacy Notice. If we make material changes to this Privacy Notice, we will notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this Privacy Notice frequently to be informed of how we are protecting your information.
 
 ## 10. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
 

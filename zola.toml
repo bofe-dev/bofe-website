@@ -12,6 +12,14 @@ theme = "catppuccin-mocha"
 lang-name = "English"
 
 client-repository = "Client repository"
+files-description = "Upload files and keep them organized in folders."
+files-title = "File organization"
+preview-description = "Browse image and video thumbnails, and preview supported documents."
+preview-title = "Previews"
+product-overview = "A closer look"
+product-overview-description = "Bofe brings file storage and management together in a web app backed by an open-source service."
+security-description = "Create an account, manage sessions, and control access to your files."
+security-title = "Account access"
 description = "With Bofe you can upload and manage your files"
 download = "Download"
 get-it-on-google-play = "Get it on Google Play"
@@ -32,6 +40,14 @@ version = "Version"
 lang-name = "Español"
 
 client-repository = "Repositorio del cliente"
+files-description = "Sube archivos y mantenlos organizados en carpetas."
+files-title = "Organización de archivos"
+preview-description = "Explora miniaturas de imágenes y videos, y previsualiza documentos compatibles."
+preview-title = "Vistas previas"
+product-overview = "Conoce Bofe"
+product-overview-description = "Bofe reúne almacenamiento y administración de archivos en una aplicación web respaldada por un servicio de código abierto."
+security-description = "Crea una cuenta, administra sesiones y controla el acceso a tus archivos."
+security-title = "Acceso a tu cuenta"
 description = "Con Bofe puedes subir y manejar tus archivos"
 download = "Descargar"
 get-it-on-google-play = "Obtenla en Google Play"
@@ -50,3 +66,6 @@ version = "Versión"
 
 [extra]
 version = "0.0.0-alpha.10"
+
+[link_checker]
+skip_prefixes = ["https://bofe.app"]

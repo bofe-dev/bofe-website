@@ -1,8 +1,8 @@
 +++
 title = "Terms of Service"
 slug = "terms"
-date = "2026-10-19"
-updated = "2026-10-19"
+date = "2026-11-29"
+updated = "2026-11-29"
 +++
 
 ## AGREEMENT TO OUR LEGAL TERMS
@@ -45,29 +45,31 @@ We recommend that you print a copy of these Legal Terms for your records.
 
 [11. PRIVACY POLICY](#11-privacy-policy)
 
-[12. TERM AND TERMINATION](#12-term-and-termination)
+[12. SUBSCRIPTIONS AND STORAGE BILLING](#12-subscriptions-and-storage-billing)
 
-[13. MODIFICATIONS AND INTERRUPTIONS](#13-modifications-and-interruptions)
+[13. TERM AND TERMINATION](#13-term-and-termination)
 
-[14. GOVERNING LAW](#14-governing-law)
+[14. MODIFICATIONS AND INTERRUPTIONS](#14-modifications-and-interruptions)
 
-[15. DISPUTE RESOLUTION](#15-dispute-resolution)
+[15. GOVERNING LAW](#15-governing-law)
 
-[16. CORRECTIONS](#16-corrections)
+[16. DISPUTE RESOLUTION](#16-dispute-resolution)
 
-[17. DISCLAIMER](#17-disclaimer)
+[17. CORRECTIONS](#17-corrections)
 
-[18. LIMITATIONS OF LIABILITY](#18-limitations-of-liability)
+[18. DISCLAIMER](#18-disclaimer)
 
-[19. INDEMNIFICATION](#19-indemnification)
+[19. LIMITATIONS OF LIABILITY](#19-limitations-of-liability)
 
-[20. USER DATA](#20-user-data)
+[20. INDEMNIFICATION](#20-indemnification)
 
-[21. ELECTRONIC COMMUNICATIONS, TRANSACTIONS, AND SIGNATURES](#21-electronic-communications-transactions-and-signatures)
+[21. USER DATA](#21-user-data)
 
-[22. MISCELLANEOUS](#22-miscellaneous)
+[22. ELECTRONIC COMMUNICATIONS, TRANSACTIONS, AND SIGNATURES](#22-electronic-communications-transactions-and-signatures)
 
-[23. CONTACT US](#23-contact-us)
+[23. MISCELLANEOUS](#23-miscellaneous)
+
+[24. CONTACT US](#24-contact-us)
 
 ## 1. OUR SERVICES
 
@@ -102,7 +104,7 @@ Any breach of these Intellectual Property Rights will constitute a material brea
 
 ### Your submissions
 
-Please review this section and the "[PROHIBITED ACTIVITIES](#6-prohibited-activities) " section carefully prior to using our Services to understand the (a) rights you give us and (b) obligations you have when you post or upload any content through the Services.
+Please review this section and the "[PROHIBITED ACTIVITIES](#6-prohibited-activities)" section carefully prior to using our Services to understand the (a) rights you give us and (b) obligations you have when you post or upload any content through the Services.
 
 #### Submissions: By directly sending us any question, comment, suggestion, idea, feedback, or other information about the Services ("Submissions"), you agree to assign to us all intellectual property rights in such Submission. You agree that we shall own this Submission and be entitled to its unrestricted use and dissemination for any lawful purpose, commercial or otherwise, without acknowledgment or compensation to you.
 
@@ -127,7 +129,7 @@ You may be required to register to use the Services. You agree to keep your pass
 
 ## 5. SOFTWARE
 
-We may include software for use in connection with our Services. If such software is accompanied by an end user license agreement ("EULA"), the terms of the EULA will govern your use of the software. If such software is not accompanied by a EULA, then we grant to you a non-exclusive, revocable, personal, and non-transferable license to use such software solely in connection with our services and in accordance with these Legal Terms. Any software and any related documentation is provided "AS IS" without warranty of any kind, either express or implied, including, without limitation, the implied warranties of merchantability, fitness for a particular purpose, or non-infringement. You accept any and all risk arising out of use or performance of any software. You may not reproduce or redistribute any software except in accordance with the EULA or these Legal Terms.
+We may include software for use in connection with our Services. If such software is accompanied by an end user license agreement ("EULA"), the terms of the EULA will govern your use of the software. If such software is not accompanied by an EULA, then we grant to you a non-exclusive, revocable, personal, and non-transferable license to use such software solely in connection with our services and in accordance with these Legal Terms. Any software and any related documentation is provided "AS IS" without warranty of any kind, either express or implied, including, without limitation, the implied warranties of merchantability, fitness for a particular purpose, or non-infringement. You accept any and all risk arising out of use or performance of any software. You may not reproduce or redistribute any software except in accordance with the EULA or these Legal Terms.
 
 ## 6. PROHIBITED ACTIVITIES
 
@@ -187,29 +189,45 @@ The following terms apply when you use the App obtained from either the Apple St
 
 ## 10. SERVICES MANAGEMENT
 
-We reserve the right, but not the obligation, to: (1) monitor the Services for violations of these Legal Terms; (2) take appropriate legal action against anyone who, in our sole discretion, violates the law or these Legal Terms, including without limitation, reporting such user to law enforcement authorities; (3) in our sole discretion and without limitation, refuse, restrict access to, limit the availability of, or disable (to the extent technologically feasible) any of your Contributions or any portion thereof; (4) in our sole discretion and without limitation, notice, or liability, to remove from the Services or otherwise disable all files and content that are excessive in size or are in any way burdensome to our systems; and (5) otherwise manage the Services in a manner designed to protect our rights and property and to facilitate the proper functioning of the Services.
+We reserve the right, but not the obligation, to: (1) monitor the Services for violations of these Legal Terms; (2) take appropriate legal action against anyone who, in our sole discretion, violates the law or these Legal Terms, including without limitation, reporting such user to law enforcement authorities; (3) in our sole discretion and without limitation, refuse, restrict access to, limit the availability of, or disable (to the extent technologically feasible) any of your Contributions or any portion thereof; (4) in our sole discretion and without limitation, without notice or liability, to remove from the Services or otherwise disable all files and content that are excessive in size or are in any way burdensome to our systems; and (5) otherwise manage the Services in a manner designed to protect our rights and property and to facilitate the proper functioning of the Services.
 
 ## 11. PRIVACY POLICY
 
 We care about data privacy and security. Please review our [Privacy Policy](/privacy). By using the Services, you agree to be bound by our [Privacy Policy](/privacy), which is incorporated into these Legal Terms.
 
-## 12. TERM AND TERMINATION
+## 12. SUBSCRIPTIONS AND STORAGE BILLING
+
+**Paid plans.** We offer optional subscriptions that increase the storage allowance available to your account. A subscription does not transfer ownership of any Content or Marks and does not expand the license granted in Section 2.
+
+**Fees and metered usage.** Your subscription sets the maximum total storage for your account. Storage up to the free quota shown in the App is provided at no charge. We measure the storage you actually use above that free quota and charge the published per-byte-per-hour rate for the time that storage is held. The estimated monthly price shown in the App is illustrative; actual charges depend on your usage.
+
+**Payment and renewal.** Checkout and payment are processed by Polar, not by us. We do not receive or store full payment card details. Subscriptions renew until canceled. By purchasing a subscription you authorize Polar and us to charge the applicable fees to your selected payment method. You are responsible for providing accurate billing information and for any applicable taxes.
+
+**Fees charged by Polar.** Polar may charge fees in addition to the prices we publish, such as payment-processing, currency-conversion, or similar charges applied by Polar or by your payment method provider. Those fees are charged by Polar or your payment method provider, are outside our control, and we are not responsible for them or for refunding them. Please review Polar's fee disclosures before completing your purchase.
+
+**Cancellation and restore.** You can cancel at any time in your account settings. Cancellation takes effect at the end of the current billing period, and the paid allowance remains available until then. Before canceling, you must reduce your used storage to the free quota. You may restore a canceled subscription before it ends. After a subscription ends or is revoked, your allowance reverts to the free quota, and files above that quota may not be accessible until you free space or start a new subscription. Fees already paid are not refunded for unused time unless required by applicable law or stated otherwise at checkout.
+
+**Changes to fees.** We will notify you before a fee change applies to an active subscription. If you do not agree, you may cancel before the effective date. Nothing in Section 14 removes this notice obligation.
+
+**Billing questions.** Contact [contact@bofe.app](mailto:contact@bofe.app) for billing questions or disputes. Payment-method and card issues are handled by Polar.
+
+## 13. TERM AND TERMINATION
 
 These Legal Terms shall remain in full force and effect while you use the Services. WITHOUT LIMITING ANY OTHER PROVISION OF THESE LEGAL TERMS, WE RESERVE THE RIGHT TO, IN OUR SOLE DISCRETION AND WITHOUT NOTICE OR LIABILITY, DENY ACCESS TO AND USE OF THE SERVICES (INCLUDING BLOCKING CERTAIN IP ADDRESSES), TO ANY PERSON FOR ANY REASON OR FOR NO REASON, INCLUDING WITHOUT LIMITATION FOR BREACH OF ANY REPRESENTATION, WARRANTY, OR COVENANT CONTAINED IN THESE LEGAL TERMS OR OF ANY APPLICABLE LAW OR REGULATION. WE MAY TERMINATE YOUR USE OR PARTICIPATION IN THE SERVICES OR DELETE YOUR ACCOUNT AND ANY CONTENT OR INFORMATION THAT YOU POSTED AT ANY TIME, WITHOUT WARNING, IN OUR SOLE DISCRETION.
 
 If we terminate or suspend your account for any reason, you are prohibited from registering and creating a new account under your name, a fake or borrowed name, or the name of any third party, even if you may be acting on behalf of the third party. In addition to terminating or suspending your account, we reserve the right to take appropriate legal action, including without limitation pursuing civil, criminal, and injunctive redress.
 
-## 13. MODIFICATIONS AND INTERRUPTIONS
+## 14. MODIFICATIONS AND INTERRUPTIONS
 
 We reserve the right to change, modify, or remove the contents of the Services at any time or for any reason at our sole discretion without notice. However, we have no obligation to update any information on our Services. We will not be liable to you or any third party for any modification, price change, suspension, or discontinuance of the Services.
 
 We cannot guarantee the Services will be available at all times. We may experience hardware, software, or other problems or need to perform maintenance related to the Services, resulting in interruptions, delays, or errors. We reserve the right to change, revise, update, suspend, discontinue, or otherwise modify the Services at any time or for any reason without notice to you. You agree that we have no liability whatsoever for any loss, damage, or inconvenience caused by your inability to access or use the Services during any downtime or discontinuance of the Services. Nothing in these Legal Terms will be construed to obligate us to maintain and support the Services or to supply any corrections, updates, or releases in connection therewith.
 
-## 14. GOVERNING LAW
+## 15. GOVERNING LAW
 
 These Legal Terms shall be governed by and defined following the laws of Argentina. Bofe Group and yourself irrevocably consent that the courts of Argentina shall have exclusive jurisdiction to resolve any dispute which may arise in connection with these Legal Terms.
 
-## 15. DISPUTE RESOLUTION
+## 16. DISPUTE RESOLUTION
 
 ### Informal Negotiations
 
@@ -227,36 +245,36 @@ The Parties agree that any dispute shall be limited to the Dispute between the P
 
 The Parties agree that the following Disputes are not subject to the above provisions concerning informal negotiations: (a) any Disputes seeking to enforce or protect, or concerning the validity of, any of the intellectual property rights of a Party; (b) any Dispute related to, or arising from, allegations of theft, piracy, invasion of privacy, or unauthorized use; and (c) any claim for injunctive relief. If this provision is found to be illegal or unenforceable, then neither Party will elect to litigate any Dispute falling within that portion of this provision found to be illegal or unenforceable and such Dispute shall be decided by a court of competent jurisdiction within the courts of Argentina.
 
-## 16. CORRECTIONS
+## 17. CORRECTIONS
 
 There may be information on the Services that contains typographical errors, inaccuracies, or omissions, including descriptions, pricing, availability, and various other information. We reserve the right to correct any errors, inaccuracies, or omissions and to change or update the information on the Services at any time, without prior notice.
 
-## 17. DISCLAIMER
+## 18. DISCLAIMER
 
 THE SERVICES ARE PROVIDED ON AN AS-IS AND AS-AVAILABLE BASIS. YOU AGREE THAT YOUR USE OF THE SERVICES WILL BE AT YOUR SOLE RISK. TO THE FULLEST EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, IN CONNECTION WITH THE SERVICES AND YOUR USE THEREOF, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE MAKE NO WARRANTIES OR REPRESENTATIONS ABOUT THE ACCURACY OR COMPLETENESS OF THE SERVICES' CONTENT OR THE CONTENT OF ANY WEBSITES OR MOBILE APPLICATIONS LINKED TO THE SERVICES AND WE WILL ASSUME NO LIABILITY OR RESPONSIBILITY FOR ANY (1) ERRORS, MISTAKES, OR INACCURACIES OF CONTENT AND MATERIALS, (2) PERSONAL INJURY OR PROPERTY DAMAGE, OF ANY NATURE WHATSOEVER, RESULTING FROM YOUR ACCESS TO AND USE OF THE SERVICES, (3) ANY UNAUTHORIZED ACCESS TO OR USE OF OUR SECURE SERVERS AND/OR ANY AND ALL PERSONAL INFORMATION AND/OR FINANCIAL INFORMATION STORED THEREIN, (4) ANY INTERRUPTION OR CESSATION OF TRANSMISSION TO OR FROM THE SERVICES, (5) ANY BUGS, VIRUSES, TROJAN HORSES, OR THE LIKE WHICH MAY BE TRANSMITTED TO OR THROUGH THE SERVICES BY ANY THIRD PARTY, AND/OR (6) ANY ERRORS OR OMISSIONS IN ANY CONTENT AND MATERIALS OR FOR ANY LOSS OR DAMAGE OF ANY KIND INCURRED AS A RESULT OF THE USE OF ANY CONTENT POSTED, TRANSMITTED, OR OTHERWISE MADE AVAILABLE VIA THE SERVICES. WE DO NOT WARRANT, ENDORSE, GUARANTEE, OR ASSUME RESPONSIBILITY FOR ANY PRODUCT OR SERVICE ADVERTISED OR OFFERED BY A THIRD PARTY THROUGH THE SERVICES, ANY HYPERLINKED WEBSITE, OR ANY WEBSITE OR MOBILE APPLICATION FEATURED IN ANY BANNER OR OTHER ADVERTISING, AND WE WILL NOT BE A PARTY TO OR IN ANY WAY BE RESPONSIBLE FOR MONITORING ANY TRANSACTION BETWEEN YOU AND ANY THIRD-PARTY PROVIDERS OF PRODUCTS OR SERVICES. AS WITH THE PURCHASE OF A PRODUCT OR SERVICE THROUGH ANY MEDIUM OR IN ANY ENVIRONMENT, YOU SHOULD USE YOUR BEST JUDGMENT AND EXERCISE CAUTION WHERE APPROPRIATE.
 
-## 18. LIMITATIONS OF LIABILITY
+## 19. LIMITATIONS OF LIABILITY
 
-IN NO EVENT WILL WE OR OUR DIRECTORS, EMPLOYEES, OR AGENTS BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFIT, LOST REVENUE, LOSS OF DATA, OR OTHER DAMAGES ARISING FROM YOUR USE OF THE SERVICES, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION, WILL AT ALL TIMES BE LIMITED TO THE LESSER OF THE AMOUNT PAID, IF ANY, BY YOU TO US DURING THE one (1) MONTH PERIOD PRIOR TO ANY CAUSE OF ACTION ARISING OR $10.00 USD.
+IN NO EVENT WILL WE OR OUR DIRECTORS, EMPLOYEES, OR AGENTS BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFIT, LOST REVENUE, LOSS OF DATA, OR OTHER DAMAGES ARISING FROM YOUR USE OF THE SERVICES, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION, WILL AT ALL TIMES BE LIMITED TO THE LESSER OF THE AMOUNT PAID, IF ANY, BY YOU TO US (INCLUDING SUBSCRIPTION AND USAGE CHARGES) DURING THE ONE (1) MONTH PERIOD PRIOR TO ANY CAUSE OF ACTION ARISING OR $10.00 USD.
 
 CERTAIN JURISDICTIONS DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES OR THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES. IF THESE LAWS APPLY TO YOU, SOME OR ALL OF THE ABOVE DISCLAIMERS OR LIMITATIONS MAY NOT APPLY TO YOU, AND YOU MAY HAVE ADDITIONAL RIGHTS.
 
-## 19. INDEMNIFICATION
+## 20. INDEMNIFICATION
 
 You agree to defend, indemnify, and hold us harmless, including our subsidiaries, affiliates, and all of our respective officers, agents, partners, and employees, from and against any loss, damage, liability, claim, or demand, including reasonable attorneys’ fees and expenses, made by any third party due to or arising out of: (1) use of the Services; (2) breach of these Legal Terms; (3) any breach of your representations and warranties set forth in these Legal Terms; (4) your violation of the rights of a third party, including but not limited to intellectual property rights; or (5) any overt harmful act toward any other user of the Services with whom you connected via the Services. Notwithstanding the foregoing, we reserve the right, at your expense, to assume the exclusive defense and control of any matter for which you are required to indemnify us, and you agree to cooperate, at your expense, with our defense of such claims. We will use reasonable efforts to notify you of any such claim, action, or proceeding which is subject to this indemnification upon becoming aware of it.
 
-## 20. USER DATA
+## 21. USER DATA
 
 We will maintain certain data that you transmit to the Services for the purpose of managing the performance of the Services, as well as data relating to your use of the Services. We perform regular routine backups of data, but you remain responsible for the accuracy and legality of any data you transmit or any activity you undertake using the Services. You agree that we shall have no liability to you for any loss or corruption of any such data, and you hereby waive any right of action against us arising from any such loss or corruption of such data.
 
-## 21. ELECTRONIC COMMUNICATIONS, TRANSACTIONS, AND SIGNATURES
+## 22. ELECTRONIC COMMUNICATIONS, TRANSACTIONS, AND SIGNATURES
 
 Visiting the Services, sending us emails, and completing online forms constitute electronic communications. You consent to receive electronic communications, and you agree that all agreements, notices, disclosures, and other communications we provide to you electronically, via email and on the Services, satisfy any legal requirement that such communication be in writing. YOU HEREBY AGREE TO THE USE OF ELECTRONIC SIGNATURES, CONTRACTS, ORDERS, AND OTHER RECORDS, AND TO ELECTRONIC DELIVERY OF NOTICES, POLICIES, AND RECORDS OF TRANSACTIONS INITIATED OR COMPLETED BY US OR VIA THE SERVICES. You hereby waive any rights or requirements under any statutes, regulations, rules, ordinances, or other laws in any jurisdiction which require an original signature or delivery or retention of non-electronic records, or to payments or the granting of credits by any means other than electronic means.
 
-## 22. MISCELLANEOUS
+## 23. MISCELLANEOUS
 
 These Legal Terms and any policies or operating rules posted by us on the Services or in respect to the Services constitute the entire agreement and understanding between you and us. Our failure to exercise or enforce any right or provision of these Legal Terms shall not operate as a waiver of such right or provision. These Legal Terms operate to the fullest extent permissible by law. We may assign any or all of our rights and obligations to others at any time. We shall not be responsible or liable for any loss, damage, delay, or failure to act caused by any cause beyond our reasonable control. If any provision or part of a provision of these Legal Terms is determined to be unlawful, void, or unenforceable, that provision or part of the provision is deemed severable from these Legal Terms and does not affect the validity and enforceability of any remaining provisions. There is no joint venture, partnership, employment or agency relationship created between you and us as a result of these Legal Terms or use of the Services. You agree that these Legal Terms will not be construed against us by virtue of having drafted them. You hereby waive any and all defenses you may have based on the electronic form of these Legal Terms and the lack of signing by the parties hereto to execute these Legal Terms.
 
-## 23. CONTACT US
+## 24. CONTACT US
 
 In order to resolve a complaint regarding the Services or to receive further information regarding use of the Services, you may email us at [contact@bofe.app](mailto:contact@bofe.app).

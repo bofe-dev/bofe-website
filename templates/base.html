@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ lang }}">
     <head>
         <meta charset="UTF-8" />
         <meta
             name="viewport"
-            content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, viewport-fit: contain"
+            content="width=device-width, initial-scale=1, viewport-fit=cover"
         />
         <title>{% block title %}Bofe{% endblock title %}</title>
         <link rel="stylesheet" href="{{ get_url(path='style.css') }}" />
@@ -32,11 +32,11 @@
 
                 <div class="navbar-end sm:hidden">
                     <div class="dropdown dropdown-end">
-                        <div tabindex="0" role="button" class="btn btn-ghost">
+                        <button type="button" class="btn btn-ghost" aria-label="Open menu">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
                               <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
                             </svg>
-                        </div>
+                        </button>
                         <ul
                             tabindex="-1"
                             class="menu dropdown-content mt-4"
@@ -54,7 +54,7 @@
                     <aside class="opacity-75">
                         <p>
                             <a
-                                href="https://github.com/bofe-dev/bofe_website"
+                                href="https://github.com/bofe-dev/bofe-website"
                                 target="_blank"
                                 title="{{ trans(key='go-to-source-code', lang=lang) }}"
                             >
