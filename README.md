@@ -1,6 +1,6 @@
 <h1 align="center"><img height="36" src="https://about.bofe.app/icon.svg"/>&nbsp;<b>Bofe website</b></h1>
 
-<p align="center">Cloud storage platform</p>
+<p align="center">Free and open-source cloud storage platform designed for privacy and user control.</p>
 
 <p align="center">
   <a href="https://github.com/bofe-dev/bofe-website/blob/main/LICENSE">
@@ -30,7 +30,7 @@
     /></a>
 </p>
 
-With **Bofe** you can upload and manage your files.
+**Bofe** is a free and open-source cloud storage platform built entirely with Rust. This repository contains the project website and documentation.
 
 > [!NOTE]
 > This repository contains the website for the project.
